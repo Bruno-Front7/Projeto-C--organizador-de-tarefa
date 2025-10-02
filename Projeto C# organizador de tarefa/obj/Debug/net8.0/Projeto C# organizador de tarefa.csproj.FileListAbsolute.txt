@@ -1,0 +1,14 @@
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\bin\Debug\net8.0\Projeto C# organizador de tarefa.exe
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\bin\Debug\net8.0\Projeto C# organizador de tarefa.deps.json
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\bin\Debug\net8.0\Projeto C# organizador de tarefa.runtimeconfig.json
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\bin\Debug\net8.0\Projeto C# organizador de tarefa.dll
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\bin\Debug\net8.0\Projeto C# organizador de tarefa.pdb
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.AssemblyInfoInputs.cache
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.AssemblyInfo.cs
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.csproj.CoreCompileInputs.cache
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.dll
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\refint\Projeto C# organizador de tarefa.dll
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.pdb
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\Projeto C# organizador de tarefa.genruntimeconfig.cache
+C:\Users\Bruno\Desktop\PROJETOS\Projeto C# organizador de tarefa\Projeto C# organizador de tarefa\obj\Debug\net8.0\ref\Projeto C# organizador de tarefa.dll
